@@ -12,7 +12,7 @@
   width: 70%;
 }
 
-.biseyebrow {
+.bis-eyebrow {
   font-family: "JetBrains Mono", monospace;
   font-size: 0.8rem;
   letter-spacing: 0.2rem;
@@ -22,7 +22,7 @@
   text-transform: uppercase;
 }
 
-.bistitle {
+.bis-title {
   font-size: clamp(2rem, 3.8vw, 3.8rem);
   font-weight: 400;
   line-height: -1.05;
@@ -33,13 +33,13 @@
   margin-top: 0;
 }
 
-.bisheader {
+.bis-header {
   display: flex;
   justify-content: space-between;
   margin-bottom: 2.2rem;
 }
 
-.bisblurb {
+.bis-blurb {
   font-family: "Satoshi";
   font-size: 1.05rem;
   color: #7a7a80;
@@ -47,7 +47,7 @@
   margin-top: 0;
 }
 
-.biscomplexity {
+.bis-complexity {
   display: flex;
   gap: 28px;
   font-family: "JetBrains Mono", monospace;
@@ -55,29 +55,29 @@
   color: #7a7a80;
 }
 
-.biscomplexity-label {
+.bis-complexity-label {
   font-size: 0.75rem;
   letter-spacing: 0.2em;
   margin-bottom: 6px;
   text-transform: uppercase;
 }
 
-.bistime-value {
+.bis-time-value {
   color: #ff6a3d;
 }
 
-.bisspace-value {
+.bis-space-value {
   color: #7c8cff;
 }
 
-.bisgrid {
+.bis-grid {
   display: grid;
   grid-template-columns: 1.35fr 1fr;
   gap: 24px;
   align-items: stretch;
 }
 
-.bisstage {
+.bis-stage {
   height: 20rem;
   background: #141416;
   border: 1px solid #262629;
@@ -88,7 +88,7 @@
   justify-content: center;
 }
 
-.bisboxs {
+.bis-boxs {
   display: flex;
   justify-content: center;
   align-items: flex-start;
@@ -96,20 +96,20 @@
   flex-wrap: wrap;
 }
 
-.bisbox-wrapper {
+.bis-box-wrapper {
   display: flex;
   flex-direction: column;
   align-items: center;
 }
 
-.bisindex {
+.bis-index {
   margin-bottom: 4px;
   font-size: 0.6rem;
   font-family: "JetBrains Mono", monospace;
   color: #7a7a80;
 }
 
-.bisbox {
+.bis-box {
   width: 44px;
   height: 44px;
   display: flex;
@@ -131,7 +131,7 @@
   opacity: 0.35;
 }
 
-.bisstatus {
+.bis-status {
   font-family: "JetBrains Mono", monospace;
   font-size: 12px;
   color: #7a7a80;
@@ -141,7 +141,7 @@
   padding-top: 16px;
 }
 
-.biscode-panel {
+.bis-code-panel {
   background: #141416;
   border: 1px solid #262629;
   border-radius: 16px;
@@ -150,7 +150,7 @@
   flex-direction: column;
 }
 
-.biscode-header {
+.bis-code-header {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -158,47 +158,47 @@
   border-bottom: 1px solid #262629;
 }
 
-.bisdummy-btns {
+.bis-dummy-btns {
   display: flex;
   align-items: center;
   gap: 8px;
 }
 
-.bisred-btn,
-.bisyellow-btn,
-.bisgreen-btn {
+.bis-red-btn,
+.bis-yellow-btn,
+.bis-green-btn {
   width: 10px;
   height: 10px;
   border-radius: 50%;
   display: inline-block;
 }
 
-.bisred-btn {
+.bis-red-btn {
   background-color: #ff5f56;
 }
 
-.bisyellow-btn {
+.bis-yellow-btn {
   background-color: #ffbd2e;
 }
 
-.bisgreen-btn {
+.bis-green-btn {
   background-color: #27c93f;
 }
 
-.bisfilename {
+.bis-filename {
   font-family: "JetBrains Mono", monospace;
   font-size: 12px;
   color: #7a7a80;
   margin-left: 8px;
 }
 
-.bisheader-complexity {
+.bis-header-complexity {
   color: #ff6a3d;
   font-family: "JetBrains Mono", monospace;
   font-size: 0.8rem;
 }
 
-.biscode-block {
+.bis-code-block {
   margin: 0;
   padding: 16px 0;
   font-family: "JetBrains Mono", monospace;
@@ -208,19 +208,19 @@
   flex: 1;
 }
 
-.biscode-line {
+.bis-code-line {
   padding: 1px 20px;
   white-space: pre;
   border-left: 2px solid transparent;
   color: #f3f2ed;
 }
 
-.biscode-line-active {
+.bis-code-line-active {
   background: rgba(255, 106, 61, 0.1);
   border-left-color: #ff6a3d;
 }
 
-.bisline-no {
+.bis-line-no {
   display: inline-block;
   width: 20px;
   color: #4a4a4f;
@@ -228,7 +228,7 @@
   margin-right: 4px;
 }
 
-.biscontrols {
+.bis-controls {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -236,7 +236,7 @@
   margin-top: 24px;
 }
 
-.bisicon-btn {
+.bis-icon-btn {
   width: 32px;
   height: 32px;
   border-radius: 50%;
@@ -250,17 +250,17 @@
   transition: border-color 0.2s, color 0.2s;
 }
 
-.bisicon-btn:hover:not(:disabled) {
+.bis-icon-btn:hover:not(:disabled) {
   color: #f3f2ed;
   border-color: rgba(243, 242, 237, 0.3);
 }
 
-.bisicon-btn:disabled {
+.bis-icon-btn:disabled {
   opacity: 0.3;
   cursor: not-allowed;
 }
 
-.bisplay-btn {
+.bis-play-btn {
   width: 44px;
   height: 44px;
   border-radius: 50%;
@@ -275,11 +275,11 @@
   transition: opacity 0.2s;
 }
 
-.bisplay-btn:hover {
+.bis-play-btn:hover {
   opacity: 0.9;
 }
 
-.bisshuffle-btn {
+.bis-shuffle-btn {
   display: inline-flex;
   align-items: center;
   gap: 8px;
@@ -295,12 +295,12 @@
   transition: border-color 0.2s, color 0.2s;
 }
 
-.bisshuffle-btn:hover {
+.bis-shuffle-btn:hover {
   color: #f3f2ed;
   border-color: rgba(243, 242, 237, 0.3);
 }
 
-.bisinput {
+.bis-input {
   height: 36px;
   width: 3.5rem;
   border-radius: 999px;
@@ -310,22 +310,22 @@
   border: solid #262629;
 }
 
-.bisinput:focus {
+.bis-input:focus {
   border-color: #ff6a3d;
   outline: none
 }
 
-.bisinput::-webkit-outer-spin-button,
-.bisinput::-webkit-inner-spin-button {
+.bis-input::-webkit-outer-spin-button,
+.bis-input::-webkit-inner-spin-button {
   -webkit-appearance: none;
   margin: 0;
 }
 
-.bisinput[type="number"] {
+.bis-input[type="number"] {
   appearance: textfield;
 }
 
-.bisspeed {
+.bis-speed {
   display: flex;
   align-items: center;
   gap: 10px;
@@ -335,12 +335,12 @@
   margin-left: auto;
 }
 
-.bisspeed input[type="range"] {
+.bis-speed input[type="range"] {
   accent-color: #ff6a3d;
   width: 130px;
 }
 
-.bisstats {
+.bis-stats {
   display: flex;
   gap: 24px;
   margin-top: 18px;
@@ -349,27 +349,27 @@
   color: #7a7a80;
 }
 
-.bisstats b {
+.bis-stats b {
   color: #f3f2ed;
   font-size: 15px;
 }
 
-.bissteps {
+.bis-steps {
   color: #7a7a80;
 }
 
-.biskeyword {
+.bis-keyword {
   color: #ff6a3d;
 }
 
-.bisnumber {
+.bis-number {
   color: #7c8cff;
 }
 
-.bissymbol {
+.bis-symbol {
   color: #7a7a80;
 }
 
-.bistype {
+.bis-type {
   color: #56b6c2;
 }
