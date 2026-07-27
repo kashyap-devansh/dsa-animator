@@ -207,7 +207,7 @@ const Push = () => {
 
         <div className="p-header">
           <p className="i-blurb">
-            New Elements comes in top of the previous element.
+            Every new element is added to the top of the stack.
           </p>
 
           <div className="p-complexity">
