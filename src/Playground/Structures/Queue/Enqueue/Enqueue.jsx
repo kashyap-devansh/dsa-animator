@@ -101,7 +101,7 @@ const SpeedDelay = {
   10: 90,
 };
 
-const Push = () => {
+const Enqueue = () => {
   const [inputValue, setInputValue] = useState("");
   const [index, setIndex] = useState(0);
   const [playing, setPlaying] = useState(false);
@@ -332,4 +332,4 @@ const Push = () => {
   )
 }
 
-export default Push;
+export default Enqueue;
