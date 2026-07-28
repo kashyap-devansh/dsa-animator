@@ -186,8 +186,14 @@
   transform: translateY(-11px);
 }
 
-.rear {
+.en-rear {
   color: #b4ff39;
+  font-family: "JetBrains Mono";
+  font-size: 0.8rem;
+  margin-top: -1rem;
+  width: 44px;
+  text-align: center;
+  transform: translateY(25px);
 }
 
 .en-code-panel {
