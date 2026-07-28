@@ -17,7 +17,7 @@ const Stack = () => {
 
   return (
     <div className="stack-ui">
-      <p className="stack-ui-eyebrow">Linked List</p>
+      <p className="stack-ui-eyebrow">Stack</p>
 
       <div className="stack-ui-grid">
         {
